@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>크리스마스 롤링페이퍼</title>
+<meta name="claude:search" content="친구 8명이 서로의 선물 상자 안에 메모지 편지를 붙이고 펜으로 그림을 그려 꾸미는 크리스마스 롤링페이퍼 페이지. 메모지는 끌어서 옮기고 크기를 조절할 수 있으며 모바일에서도 쓸 수 있다. 내 상자는 12월 25일에 열린다. 아이보리와 파스텔 톤. 비슷한 것: 온라인 롤링페이퍼, 메시지 보드.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#fbf5e6;--ink:#5b4636;--card:#fffaf0;--paper:#fffdf7;--line:#eadfc8;--frame:#e6d2ae;--btn:#f2b8b0;--btnink:#5b4636;--shadow:rgba(120,85,45,.16);color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2b2520;--ink:#f3e8d6;--card:#3a322b;--paper:#342e28;--line:#54493f;--frame:#6b5a45;--btn:#c98d85;--btnink:#2b2520;--shadow:rgba(0,0,0,.35);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#2b2520;--ink:#f3e8d6;--card:#3a322b;--paper:#342e28;--line:#54493f;--frame:#6b5a45;--btn:#c98d85;--btnink:#2b2520;--shadow:rgba(0,0,0,.35);color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font-family:'Gaegu','Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:19px;min-height:100vh;background:radial-gradient(circle at 12% 8%,rgba(255,205,205,.35),transparent 40%),radial-gradient(circle at 90% 18%,rgba(200,225,250,.35),transparent 38%),radial-gradient(circle at 50% 100%,rgba(205,235,215,.3),transparent 45%),var(--bg)}
+main{max-width:880px;margin:0 auto;padding:22px 14px 60px}
+h1{text-align:center;font-size:clamp(1.6rem,6vw,2.3rem);margin:6px 0 0;letter-spacing:.5px}
+.sub{text-align:center;opacity:.8;margin:2px 0 16px}
+.bar{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+button,select,input,textarea{font:inherit;color:var(--ink)}
+button{cursor:pointer}
+.btn{background:var(--btn);color:var(--btnink);border:0;border-radius:999px;padding:8px 18px;font-weight:700;box-shadow:0 2px 0 var(--shadow)}
+.btn.ghost{background:var(--card);border:2px solid var(--line);box-shadow:none}
+.seg{display:inline-flex;background:var(--card);border:2px solid var(--line);border-radius:999px;padding:3px}
+.seg button{border:0;background:transparent;border-radius:999px;padding:6px 16px;font-weight:700}
+.seg button.on{background:var(--btn);color:var(--btnink)}
+select,input,textarea{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:8px 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
+.gift{background:color-mix(in srgb,var(--bc) 20%,var(--card));border:2px solid color-mix(in srgb,var(--bc) 55%,var(--line));border-radius:24px;padding:12px 6px 14px;text-align:center;position:relative;transition:transform .15s,box-shadow .15s;box-shadow:0 4px 0 var(--shadow)}
+.gift:hover{transform:translateY(-4px) rotate(-1deg);box-shadow:0 8px 14px var(--shadow)}
+.gift svg{width:104px;height:104px}
+.gift .nm{font-weight:700;display:block;font-size:1.1rem}
+.gift .cnt{position:absolute;top:10px;right:12px;background:var(--card);border:2px solid var(--line);border-radius:999px;padding:0 9px;font-size:.9rem}
+.gift input{width:100%;text-align:center}
+.inside{background:var(--card);border:2px solid var(--line);border-radius:26px;padding:14px;box-shadow:0 6px 0 var(--shadow)}
+.inside h2{text-align:center;margin:2px 0 6px;font-size:1.5rem}
+.tools{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin:8px 0 12px;padding:8px;background:var(--paper);border:2px dashed var(--line);border-radius:18px}
+.dot{width:30px;height:30px;border-radius:50%;border:3px solid transparent;padding:0;outline:1px solid var(--line)}
+.dot.on{border-color:var(--ink)}
+.sz{border-radius:999px;border:2px solid var(--line);background:var(--card);width:36px;height:36px;display:flex;align-items:center;justify-content:center;padding:0}
+.sz.on{border-color:var(--ink)}
+.sz i{display:block;background:var(--ink);border-radius:50%}
+.bwrap{overflow-x:auto;border-radius:20px;border:8px solid var(--frame);box-shadow:inset 0 0 0 2px rgba(255,255,255,.4),0 4px 12px var(--shadow);-webkit-overflow-scrolling:touch}
+.board{position:relative;width:100%;min-width:680px;aspect-ratio:10/7;container-type:inline-size;background-color:var(--paper);background-image:radial-gradient(var(--line) 1.3px,transparent 1.5px);background-size:24px 24px;overflow:hidden}
+.board canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.board.draw canvas{touch-action:none;cursor:crosshair;z-index:5000}
+.note{position:absolute;border-radius:3px;box-shadow:0 4px 10px rgba(90,60,30,.22);display:flex;flex-direction:column;color:#5b4636;touch-action:pan-x pan-y;overflow:hidden;user-select:none;-webkit-user-select:none;cursor:grab}
+.note:active{cursor:grabbing;box-shadow:0 10px 20px rgba(90,60,30,.3)}
+.board.draw .note{pointer-events:none}
+.tape{height:max(16px,2.6cqw);flex:none;background:rgba(255,255,255,.45);border-bottom:1px solid rgba(90,60,30,.1);display:flex;align-items:center;justify-content:center;touch-action:none}
+.tape::after{content:"";width:28%;height:4px;border-radius:4px;background:rgba(90,60,30,.22)}
+.nb{flex:1;padding:1.2cqw 1.6cqw 1cqw;display:flex;flex-direction:column;justify-content:space-between;min-height:0}
+.note .t{white-space:pre-wrap;word-break:break-word;font-size:max(13px,2.4cqw);line-height:1.25;overflow:hidden}
+.note .f{text-align:right;font-weight:700;font-size:max(12px,2.1cqw);margin-top:4px}
+.rz{position:absolute;right:0;bottom:0;width:24px;height:24px;cursor:nwse-resize;touch-action:none;background:linear-gradient(135deg,transparent 50%,rgba(90,60,30,.4) 50%)}
+.hint{text-align:center;font-size:.95rem;opacity:.75;margin:8px 0 0}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;z-index:9000;max-width:90vw;text-align:center}
+.modal{position:fixed;inset:0;background:rgba(60,40,20,.45);display:none;align-items:center;justify-content:center;padding:16px;z-index:8000}
+.modal.on{display:flex}
+.sheet{width:min(380px,100%);border-radius:8px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.3);color:#5b4636}
+.sheet textarea,.sheet input{width:100%;background:rgba(255,255,255,.65);border-color:rgba(90,60,30,.2);color:#5b4636}
+.sheet textarea{height:150px;resize:none;margin:8px 0}
+.row{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:10px;flex-wrap:wrap}
+.sw{width:28px;height:28px;border-radius:50%;border:3px solid transparent;padding:0;margin-right:4px}
+.sw.on{border-color:#5b4636}
+.warn{background:var(--card);border:2px dashed var(--line);border-radius:12px;padding:8px 12px;margin-bottom:12px;text-align:center;font-size:.95rem}
+</style></head>
+<body><main>
+<h1>🎄 우리의 크리스마스 롤링페이퍼 🎁</h1>
+<p class="sub">친구의 선물 상자를 눌러 편지를 붙이고 그림으로 꾸며 주세요. 내 상자는 12월 25일에 열려요 ❄</p>
+<div id="warn"></div>
+<div id="app"></div>
+</main>
+<div class="modal" id="modal"><div class="sheet" id="sheet">
+<div id="mt" style="font-weight:700"></div>
+<textarea id="txt" maxlength="200" placeholder="따뜻한 한마디를 남겨 주세요 (200자)"></textarea>
+<input id="from" maxlength="12" placeholder="from (내 이름)">
+<div class="row"><div id="sws"></div></div>
+<div class="row"><button class="btn ghost" id="del" style="display:none">삭제</button><span style="flex:1"></span><button class="btn ghost" id="cancel">취소</button><button class="btn" id="save">붙이기</button></div>
+</div></div>
+<script>
+const COLORS=['#ffe9a8','#ffd3d3','#cfe9d6','#d3e4f7','#e6d6f2','#ffdcb8'];
+const PEN=['#5b4636','#e57373','#f2a65a','#7bb98a','#6aa6d6','#b58ad6','#fffaf0'];
+const BOX=['#f4b6b6','#b9dcc3','#b7d3ee','#f7d28f','#d9c3ec','#f6c3a3','#a9d9d3','#f2b9d3'];
+const REVEAL=new Date(2026,11,25);
+let names=Array.from({length:8},(_,i)=>'친구 '+(i+1));
+let notes=[],strokes=[],mySt=[],view=null,editing=false,db=null,editId=null,toIdx=null,color=COLORS[0];
+let mode='move',penC=PEN[0],penS=6,busy=false,delArm=false,clrArm=false;
+const dirty={},gone={},pendS={},goneS={};
+let me=-1;try{me=parseInt(localStorage.getItem('rp_me')||'-1')}catch(e){}
+const $=s=>document.querySelector(s);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const locked=i=>i===me&&new Date()<REVEAL;
+const em=e=>(e&&e.message)?' ('+e.message+')':'';
+function toast(m){const t=el('div','toast',m);document.body.appendChild(t);setTimeout(()=>t.remove(),3000)}
+function boxSvg(i,open){const c=BOX[i%8];
+ return `<svg viewBox="0 0 100 100"><rect x="14" y="${open?50:42}" width="72" height="42" rx="5" fill="${c}"/><rect x="45" y="${open?50:42}" width="10" height="42" fill="#fffaf0" opacity=".8"/>${open?`<g transform="rotate(-18 20 44)"><rect x="10" y="26" width="80" height="16" rx="4" fill="${c}"/><rect x="45" y="26" width="10" height="16" fill="#fffaf0" opacity=".8"/></g>`:`<rect x="10" y="30" width="80" height="16" rx="4" fill="${c}"/><rect x="45" y="30" width="10" height="16" fill="#fffaf0" opacity=".8"/><path d="M50 30 C35 12 22 22 38 30 Z M50 30 C65 12 78 22 62 30 Z" fill="#fffaf0" opacity=".9"/>`}</svg>`}
+function render(){const app=$('#app');app.replaceChildren();if(view===null)home(app);else inside(app)}
+function home(app){
+ const bar=el('div','bar');
+ const sel=el('select');const o0=el('option',null,'나는 누구? (선택)');o0.value=-1;sel.appendChild(o0);
+ names.forEach((n,i)=>{const o=el('option',null,n);o.value=i;sel.appendChild(o)});sel.value=me;
+ sel.onchange=()=>{me=parseInt(sel.value);try{localStorage.setItem('rp_me',me)}catch(e){}render()};
+ const eb=el('button','btn ghost',editing?'✔ 이름 저장':'✏️ 이름 설정');
+ eb.onclick=()=>{if(editing){names=[...document.querySelectorAll('.gift input')].map((x,i)=>x.value.trim()||names[i]);editing=false;saveNames()}else editing=true;render()};
+ bar.append(sel,eb);app.appendChild(bar);
+ const g=el('div','grid');
+ names.forEach((n,i)=>{const b=el('div','gift');b.style.setProperty('--bc',BOX[i%8]);b.innerHTML=boxSvg(i,false);
+  if(editing){const inp=el('input');inp.value=n;inp.maxLength=10;b.appendChild(inp)}else{
+   b.appendChild(el('span','nm',n+(i===me?' (나)':'')));
+   b.appendChild(el('span','cnt',locked(i)?'🔒':'✉ '+notes.filter(x=>x.to===i).length));
+   b.style.cursor='pointer';b.onclick=()=>{if(locked(i)){toast('🎄 12월 25일에 열려요!');return}view=i;mode='move';render()}}
+  g.appendChild(b)});
+ app.appendChild(g)}
+function inside(app){
+ const bar=el('div','bar');const back=el('button','btn ghost','← 돌아가기');back.onclick=()=>{view=null;render()};
+ const add=el('button','btn','✉ 편지 쓰기');add.onclick=()=>openModal(null);
+ const seg=el('div','seg');
+ const m1=el('button',mode==='move'?'on':'','✋ 옮기기');m1.onclick=()=>{mode='move';render()};
+ const m2=el('button',mode==='draw'?'on':'','🖍 그리기');m2.onclick=()=>{mode='draw';render()};
+ seg.append(m1,m2);bar.append(back,add,seg);app.appendChild(bar);
+ const box=el('div','inside');box.appendChild(el('h2',null,names[view]+'의 선물 상자'));
+ if(mode==='draw'){const t=el('div','tools');
+  PEN.forEach(c=>{const b=el('button','dot'+(c===penC?' on':''));b.style.background=c;b.onclick=()=>{penC=c;render()};t.appendChild(b)});
+  [3,6,12].forEach(s=>{const b=el('button','sz'+(s===penS?' on':''));const i=el('i');i.style.width=i.style.height=(s+2)+'px';b.appendChild(i);b.onclick=()=>{penS=s;render()};t.appendChild(b)});
+  const u=el('button','btn ghost','↩ 되돌리기');u.onclick=undo;
+  const c=el('button','btn ghost',clrArm?'정말 모두 지울까요?':'🧹 그림 지우기');
+  c.onclick=()=>{if(!clrArm){clrArm=true;render();setTimeout(()=>{if(clrArm){clrArm=false;if(view!==null)render()}},3000)}else{clrArm=false;clearAll()}};
+  t.append(u,c);box.appendChild(t)}
+ const wrap=el('div','bwrap');const bd=el('div','board'+(mode==='draw'?' draw':''));
+ const cv=el('canvas');cv.width=1000;cv.height=700;bd.appendChild(cv);
+ const list=notes.filter(x=>x.to===view).sort((a,b)=>(a.z||a.ts)-(b.z||b.ts));
+ list.forEach((n,i)=>{if(n.x==null){n.x=4+(i%4)*24;n.y=4+Math.floor(i/4)*30;n.w=22;n.h=26}
+  const d=el('div','note');d.style.background=n.color;d.style.zIndex=2+i;d.style.rotate=(n.rot||0)+'deg';
+  const nb=el('div','nb');nb.append(el('div','t',n.text),el('div','f','from '+n.from));
+  d.append(el('div','tape'),nb);const rz=el('div','rz');d.appendChild(rz);
+  place(d,n);bindNote(d,rz,n,bd);bd.appendChild(d)});
+ wrap.appendChild(bd);box.appendChild(wrap);
+ box.appendChild(el('div','hint',mode==='draw'?'보드 위에 손가락이나 마우스로 그려 보세요 🖍':list.length?'위쪽 띠를 끌어 옮기고, 오른쪽 아래 모서리로 크기를 바꾸고, 편지를 눌러 수정하세요. 폰에서는 보드를 옆으로 밀 수 있어요.':'아직 편지가 없어요. 첫 번째 편지를 붙여 주세요! 💌'));
+ app.appendChild(box);bindCanvas(cv);drawAll(cv)}
+function place(d,n){d.style.left=n.x+'%';d.style.top=n.y+'%';d.style.width=n.w+'%';d.style.height=n.h+'%'}
+async function saveNote(n){dirty[n.id]=n;try{await db.doc('notes/'+n.id).set(n)}catch(e){toast('저장에 실패했어요'+em(e))}finally{if(dirty[n.id]===n)delete dirty[n.id]}}
+function bindNote(d,rz,n,bd){
+ const start=(e,isR)=>{if(e.button>0)return;e.stopPropagation();
+  const touch=e.pointerType==='touch',handle=isR||!!e.target.closest('.tape'),tapOnly=touch&&!handle;
+  const r=bd.getBoundingClientRect(),sx=e.clientX,sy=e.clientY,o={x:n.x,y:n.y,w:n.w,h:n.h},pid=e.pointerId;
+  let moved=false,scrolled=false;if(!tapOnly)busy=true;
+  const mv=ev=>{if(ev.pointerId!==pid)return;const px=ev.clientX-sx,py=ev.clientY-sy;
+   if(tapOnly){if(Math.abs(px)+Math.abs(py)>8)scrolled=true;return}
+   if(!moved&&Math.abs(px)+Math.abs(py)<5)return;
+   if(!moved){moved=true;n.z=Date.now();d.style.zIndex=999}
+   const dx=px/r.width*100,dy=py/r.height*100;
+   if(isR){n.w=clamp(o.w+dx,10,100-n.x);n.h=clamp(o.h+dy,12,100-n.y)}else{n.x=clamp(o.x+dx,0,100-n.w);n.y=clamp(o.y+dy,0,100-n.h)}
+   place(d,n)};
+  const up=ev=>{if(ev.pointerId!==pid)return;
+   window.removeEventListener('pointermove',mv);window.removeEventListener('pointerup',up);window.removeEventListener('pointercancel',up);busy=false;
+   if(moved){if(db)saveNote(n);return}
+   if(ev.type==='pointerup'&&!scrolled&&!isR)openModal(n)};
+  window.addEventListener('pointermove',mv);window.addEventListener('pointerup',up);window.addEventListener('pointercancel',up)};
+ d.onpointerdown=e=>start(e,false);rz.onpointerdown=e=>start(e,true)}
+function drawStroke(ctx,s){ctx.strokeStyle=s.c;ctx.lineWidth=s.s;ctx.lineCap=ctx.lineJoin='round';ctx.beginPath();const p=s.p;ctx.moveTo(p[0],p[1]);
+ if(p.length<4)ctx.lineTo(p[0]+.1,p[1]);for(let i=2;i<p.length;i+=2)ctx.lineTo(p[i],p[i+1]);ctx.stroke()}
+function drawAll(cv){cv=cv||$('canvas');if(!cv)return;const ctx=cv.getContext('2d');ctx.clearRect(0,0,1000,700);
+ strokes.filter(s=>s.to===view).sort((a,b)=>a.ts-b.ts).forEach(s=>drawStroke(ctx,s))}
+function bindCanvas(cv){const ctx=cv.getContext('2d');let cur=null;
+ const pt=e=>{const r=cv.getBoundingClientRect();return[Math.round((e.clientX-r.left)/r.width*1000),Math.round((e.clientY-r.top)/r.height*700)]};
+ cv.onpointerdown=e=>{if(mode!=='draw')return;e.preventDefault();busy=true;cv.setPointerCapture(e.pointerId);
+  cur={id:'s'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),to:view,c:penC,s:penS,p:[...pt(e)],ts:Date.now()};drawStroke(ctx,cur)};
+ cv.onpointermove=e=>{if(!cur)return;const[x,y]=pt(e),p=cur.p;if(Math.abs(x-p[p.length-2])+Math.abs(y-p[p.length-1])<3)return;
+  const l=p.length;p.push(x,y);ctx.strokeStyle=cur.c;ctx.lineWidth=cur.s;ctx.lineCap=ctx.lineJoin='round';ctx.beginPath();ctx.moveTo(p[l-2],p[l-1]);ctx.lineTo(x,y);ctx.stroke()};
+ const up=async()=>{if(!cur)return;const s=cur;cur=null;busy=false;strokes.push(s);mySt.push(s.id);
+  if(db){pendS[s.id]=s;try{await db.doc('strokes/'+s.id).set(s)}catch(e){toast('그림 저장에 실패했어요'+em(e))}finally{delete pendS[s.id]}}};
+ cv.onpointerup=cv.onpointercancel=up}
+async function undo(){const id=mySt.pop();if(!id){toast('되돌릴 그림이 없어요 (내가 그린 것만 되돌려요)');return}
+ strokes=strokes.filter(s=>s.id!==id);drawAll();goneS[id]=1;if(db){try{await db.doc('strokes/'+id).delete()}catch(e){toast('삭제에 실패했어요'+em(e))}finally{delete goneS[id]}}}
+async function clearAll(){const ids=strokes.filter(s=>s.to===view).map(s=>s.id);strokes=strokes.filter(s=>s.to!==view);ids.forEach(i=>goneS[i]=1);render();
+ if(db){try{await Promise.all(ids.map(id=>db.doc('strokes/'+id).delete()))}catch(e){toast('일부 삭제에 실패했어요'+em(e))}finally{ids.forEach(i=>delete goneS[i])}}}
+function openModal(n){editId=n?n.id:null;toIdx=n?n.to:view;delArm=false;color=n?n.color:COLORS[Math.floor(Math.random()*6)];
+ $('#mt').textContent=(n?'편지 수정하기 ✏️':names[toIdx]+'에게 쓰는 편지 ✉');
+ $('#txt').value=n?n.text:'';let f='';try{f=localStorage.getItem('rp_from')||''}catch(e){}
+ $('#from').value=n?n.from:(f||(me>=0?names[me]:''));
+ $('#del').style.display=n?'':'none';$('#del').textContent='삭제';$('#save').textContent=n?'저장':'붙이기';paintSw();$('#modal').classList.add('on')}
+function paintSw(){$('#sheet').style.background=color;const s=$('#sws');s.replaceChildren();
+ COLORS.forEach(c=>{const b=el('button','sw'+(c===color?' on':''));b.style.background=c;b.style.outline='1px solid rgba(90,60,30,.25)';b.onclick=()=>{color=c;paintSw()};s.appendChild(b)})}
+const close=()=>$('#modal').classList.remove('on');
+$('#cancel').onclick=close;
+$('#modal').onclick=e=>{if(e.target.id==='modal')close()};
+$('#save').onclick=()=>{const text=$('#txt').value.trim(),from=$('#from').value.trim();
+ if(!text){toast('내용을 적어 주세요');return}if(!from){toast('from 이름을 적어 주세요');return}
+ try{localStorage.setItem('rp_from',from)}catch(e){}
+ const old=notes.find(x=>x.id===editId);
+ const n=Object.assign({},old||{x:5+Math.random()*55,y:5+Math.random()*50,w:22,h:26,ts:Date.now(),z:Date.now(),rot:Math.round((Math.random()*6-3)*10)/10},{id:editId||('n'+Date.now().toString(36)+Math.random().toString(36).slice(2,6)),to:toIdx,text,from,color});
+ if(old)Object.assign(old,n);else notes.push(n);
+ close();render();if(db)saveNote(n)};
+$('#del').onclick=async()=>{const b=$('#del');
+ if(!delArm){delArm=true;b.textContent='정말 삭제?';setTimeout(()=>{if(delArm){delArm=false;b.textContent='삭제'}},3000);return}
+ delArm=false;const id=editId;notes=notes.filter(x=>x.id!==id);gone[id]=1;close();render();
+ if(db){try{await db.doc('notes/'+id).delete()}catch(e){toast('삭제에 실패했어요'+em(e))}finally{delete gone[id]}}};
+async function saveNames(){if(db){try{await db.doc('config/people').set({names})}catch(e){toast('이름 저장에 실패했어요'+em(e))}}}
+(async()=>{render();
+ try{db=await claude.use('db')}catch(e){db=null}
+ if(!db){$('#warn').innerHTML='<div class="warn">⚠️ 지금은 저장소에 연결되지 않아 이 화면에서만 임시로 동작해요.</div>';return}
+ db.collection('notes').onSnapshot(s=>{notes=s.docs.map(d=>d.data()).filter(x=>!gone[x.id]).map(x=>dirty[x.id]||x);if(!busy&&!document.querySelector('.modal.on')&&!editing)render()},()=>{});
+ db.collection('strokes').onSnapshot(s=>{const l=s.docs.map(d=>d.data()).filter(x=>!goneS[x.id]);const ids=new Set(l.map(x=>x.id));strokes=l.concat(Object.values(pendS).filter(p=>!ids.has(p.id)));if(view!==null&&!busy)drawAll()},()=>{});
+ db.doc('config/people').onSnapshot(s=>{if(s.exists&&Array.isArray(s.data().names)){names=s.data().names;if(!editing&&!busy)render()}},()=>{});
+})();
+</script></body></html>
